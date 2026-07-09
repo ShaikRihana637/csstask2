@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main>h1{
+            color:red
+        }
+
+        .main h2{
+            color:cadetblue
+        }
+
+        .main>.child>p+h2{
+            color:coral
+        }
+
+        .main>.child>p+h3{
+            color:blue
+        }
+
+        .main>h1~p{
+            color:purple;
+        }
+
+        .parent>p{
+            color:green;
+        }
+
+        .parent>p+h3{
+            color:orchid;
+        }
+
+        body{
+            background-color:rgb(246, 244, 242);
+        }
+
+
+
+    </style>
+    </head>
+<body>
+    <div class="main">
+        <h1>Cartoons</h1>
+        <h2>Doremon</h2>
+        <p>Shin Chan</p>
+        <div class="child">
+            <p>Tom & Jerry</p>
+            <h2>Mickey Mouse</h2>
+        </div>
+        <h2>Heidi</h2>
+        <p>Ben 10</p>
+        <h2>Pokemon</h2>
+        
+    </div>
+    <dic class="parent">
+        <p>oggy & cockroaches</p>
+        <h3>Ninja Hatori</h3></p>
+    </dic>
+</body>
+</html>
